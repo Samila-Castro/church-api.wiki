@@ -1,4 +1,18 @@
 Welcome to the church-api wiki!
+# Regras para Criação de Branches e Pull Requests
+
+## Criação de Branches
+
+- As branches devem ser criadas a partir da branch `main`. Isso garante que você está começando a partir da versão mais atual do código.
+
+## Pull Requests
+
+- Após realizar suas alterações na branch, você deve abrir um Pull Request (PR) direcionado à branch `develop`. Isso permite que as alterações sejam revisadas e testadas antes de serem mescladas na branch `main`.
+
+## Fluxo de Trabalho
+
+1. **Criar uma nova branch** a partir da `main` usando a convenção de nomenclatura:
+
 # Convenção de Nomenclatura de Branches
 
 ## Padrão de Nomeação
